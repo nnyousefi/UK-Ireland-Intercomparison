@@ -1,0 +1,41 @@
+taxon,metric,site_1,site_2,method,correlation coefficient,correlation strength,correlation direction,p_value,p_significant,q_value,q_significant
+Betu,duration,Belfast,Cardiff,pearson,-0.07,no correlation,negative,0.88,False,0.9832140176670476,False
+Betu,duration,Belfast,Dublin,pearson,0.14,weak correlation,positive,0.77,False,0.9832140176670476,False
+Betu,duration,Belfast,Invergowrie,pearson,-0.17,weak correlation,negative,0.71,False,0.96,False
+Betu,duration,Belfast,Leicester,pearson,-0.09,no correlation,negative,0.85,False,0.9832140176670476,False
+Betu,duration,Cardiff,Dublin,pearson,0.77,strong correlation,positive,0.04,True,0.22649701400233502,False
+Betu,duration,Cardiff,Invergowrie,pearson,-0.13,weak correlation,negative,0.78,False,0.9832140176670476,False
+Betu,duration,Cardiff,Leicester,pearson,0.79,strong correlation,positive,0.04,True,0.22649701400233502,False
+Betu,duration,Dublin,Invergowrie,pearson,0.22,weak correlation,positive,0.63,False,0.9333333333333332,False
+Betu,duration,Dublin,Leicester,pearson,0.89,strong correlation,positive,0.01,True,0.14285714285714285,False
+Betu,duration,Invergowrie,Leicester,pearson,-0.04,no correlation,negative,0.93,False,0.9832140176670476,False
+Betu,duration,Belfast,Cardiff,spearman,0.29,weak correlation,positive,0.5306506599466652,False,0.8417468166945524,False
+Betu,duration,Belfast,Dublin,spearman,0.29,weak correlation,positive,0.5345092286010408,False,0.8417468166945524,False
+Betu,duration,Belfast,Invergowrie,spearman,0.0,no correlation,none,1.0,False,1.0,False
+Betu,duration,Belfast,Leicester,spearman,0.29,weak correlation,positive,0.5345092286010408,False,0.8417468166945524,False
+Betu,duration,Cardiff,Dublin,spearman,0.95,very strong correlation,positive,0.0008055353363017,True,0.023015295322905714,True
+Betu,duration,Cardiff,Invergowrie,spearman,-0.07,no correlation,negative,0.877959250822513,False,0.9832140176670476,False
+Betu,duration,Cardiff,Leicester,spearman,0.95,very strong correlation,positive,0.0008055353363017,True,0.023015295322905714,True
+Betu,duration,Dublin,Invergowrie,spearman,0.04,no correlation,positive,0.9394082054712856,False,0.9832140176670476,False
+Betu,duration,Dublin,Leicester,spearman,1.0,very strong correlation,positive,0.0,True,0.0,True
+Betu,duration,Invergowrie,Leicester,spearman,0.04,no correlation,positive,0.9394082054712856,False,0.9832140176670476,False
+Poac,duration,Belfast,Cardiff,pearson,0.97,very strong correlation,positive,0.0,True,0.0,True
+Poac,duration,Belfast,Dublin,pearson,0.8,strong correlation,positive,0.03,True,0.21206510955229244,False
+Poac,duration,Belfast,Invergowrie,pearson,-0.11,weak correlation,negative,0.81,False,0.9832140176670476,False
+Poac,duration,Belfast,Leicester,pearson,0.86,strong correlation,positive,0.01,True,0.14285714285714285,False
+Poac,duration,Cardiff,Dublin,pearson,0.82,strong correlation,positive,0.02,True,0.1904761904761905,False
+Poac,duration,Cardiff,Invergowrie,pearson,0.04,no correlation,positive,0.92,False,0.9832140176670476,False
+Poac,duration,Cardiff,Leicester,pearson,0.82,strong correlation,positive,0.02,True,0.1904761904761905,False
+Poac,duration,Dublin,Invergowrie,pearson,-0.09,no correlation,negative,0.85,False,0.9832140176670476,False
+Poac,duration,Dublin,Leicester,pearson,0.47,moderate correlation,positive,0.29,False,0.6373626373626373,False
+Poac,duration,Invergowrie,Leicester,pearson,-0.12,weak correlation,negative,0.8,False,0.9832140176670476,False
+Poac,duration,Belfast,Cardiff,spearman,0.89,strong correlation,positive,0.0068071874089353,True,0.12376704379882364,False
+Poac,duration,Belfast,Dublin,spearman,0.86,strong correlation,positive,0.0136973266153256,True,0.16114501900383058,False
+Poac,duration,Belfast,Invergowrie,spearman,0.04,no correlation,positive,0.9394082054712856,False,0.9832140176670476,False
+Poac,duration,Belfast,Leicester,spearman,0.86,strong correlation,positive,0.0136973266153256,True,0.16114501900383058,False
+Poac,duration,Cardiff,Dublin,spearman,0.93,very strong correlation,positive,0.0025194724037946,True,0.062986810094865,False
+Poac,duration,Cardiff,Invergowrie,spearman,0.04,no correlation,positive,0.9394082054712856,False,0.9832140176670476,False
+Poac,duration,Cardiff,Leicester,spearman,0.79,strong correlation,positive,0.0362384626798271,True,0.22649039174891938,False
+Poac,duration,Dublin,Invergowrie,spearman,-0.04,no correlation,negative,0.9394082054712856,False,0.9832140176670476,False
+Poac,duration,Dublin,Leicester,spearman,0.64,moderate correlation,positive,0.1193923734274109,False,0.38095238095238093,False
+Poac,duration,Invergowrie,Leicester,spearman,-0.14,weak correlation,negative,0.7599453002180928,False,0.9832140176670476,False

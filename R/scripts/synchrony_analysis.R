@@ -50,15 +50,16 @@ create_corr_heatmap <- function(taxon, metric, method) {
       site_2 = factor(site_2, levels = site_order)
     )
 
-  # Translate metric names into plain English
+  # Translate metric names into shorter labels
   metric_labels <- c(
     "APIn" = "APIn",
     "duration" = "Duration",
-    "high_days" = "No. of High Days",
+    "high_days" = "No. High Days",
     "start_DOY" = "Season Start DoY",
     "end_DOY" = "Season End DoY"
-  )
+    )
 
+    
   # Create the heatmap
   p <- ggplot(
     corr_long,

@@ -1,0 +1,41 @@
+taxon,metric,site_1,site_2,method,correlation coefficient,correlation strength,correlation direction,p_value,p_significant,q_value,q_significant
+Betu,start_DOY,Belfast,Cardiff,pearson,0.62,moderate correlation,positive,0.14,False,0.411764705882353,False
+Betu,start_DOY,Belfast,Dublin,pearson,-0.8,strong correlation,negative,0.03,True,0.21206510955229244,False
+Betu,start_DOY,Belfast,Invergowrie,pearson,0.61,moderate correlation,positive,0.15,False,0.4285714285714286,False
+Betu,start_DOY,Belfast,Leicester,pearson,0.57,moderate correlation,positive,0.18,False,0.48703240246358787,False
+Betu,start_DOY,Cardiff,Dublin,pearson,-0.14,weak correlation,negative,0.76,False,0.9832140176670476,False
+Betu,start_DOY,Cardiff,Invergowrie,pearson,0.0,no correlation,positive,1.0,False,1.0,False
+Betu,start_DOY,Cardiff,Leicester,pearson,0.97,very strong correlation,positive,0.0,True,0.0,True
+Betu,start_DOY,Dublin,Invergowrie,pearson,-0.53,moderate correlation,negative,0.22,False,0.5432098765432098,False
+Betu,start_DOY,Dublin,Leicester,pearson,-0.05,no correlation,negative,0.91,False,0.9832140176670476,False
+Betu,start_DOY,Invergowrie,Leicester,pearson,-0.03,no correlation,negative,0.95,False,0.9832140176670476,False
+Betu,start_DOY,Belfast,Cardiff,spearman,0.49,moderate correlation,positive,0.2682485623178308,False,0.6028057580175973,False
+Betu,start_DOY,Belfast,Dublin,spearman,0.03,no correlation,positive,0.9537175971370362,False,0.9832140176670476,False
+Betu,start_DOY,Belfast,Invergowrie,spearman,0.75,strong correlation,positive,0.0499744618925996,True,0.2272727272727273,False
+Betu,start_DOY,Belfast,Leicester,spearman,0.46,moderate correlation,positive,0.2947004395396654,False,0.6406531294340552,False
+Betu,start_DOY,Cardiff,Dublin,spearman,0.36,weak correlation,positive,0.4271488085609062,False,0.7627657295730467,False
+Betu,start_DOY,Cardiff,Invergowrie,spearman,-0.07,no correlation,negative,0.877959250822513,False,0.9832140176670476,False
+Betu,start_DOY,Cardiff,Leicester,spearman,0.92,very strong correlation,positive,0.0034366261562175,True,0.07636947013816667,False
+Betu,start_DOY,Dublin,Invergowrie,spearman,-0.35,weak correlation,negative,0.4352104101120516,False,0.7702839117027462,False
+Betu,start_DOY,Dublin,Leicester,spearman,0.65,moderate correlation,positive,0.1174190777209434,False,0.38095238095238093,False
+Betu,start_DOY,Invergowrie,Leicester,spearman,-0.1,weak correlation,negative,0.8310822789720564,False,0.9832140176670476,False
+Poac,start_DOY,Belfast,Cardiff,pearson,0.77,strong correlation,positive,0.04,True,0.22649701400233502,False
+Poac,start_DOY,Belfast,Dublin,pearson,0.43,moderate correlation,positive,0.33,False,0.6734693877551021,False
+Poac,start_DOY,Belfast,Invergowrie,pearson,0.76,strong correlation,positive,0.05,True,0.2272727272727273,False
+Poac,start_DOY,Belfast,Leicester,pearson,0.79,strong correlation,positive,0.03,True,0.21206510955229244,False
+Poac,start_DOY,Cardiff,Dublin,pearson,0.69,moderate correlation,positive,0.09,False,0.3214285714285714,False
+Poac,start_DOY,Cardiff,Invergowrie,pearson,0.68,moderate correlation,positive,0.09,False,0.3214285714285714,False
+Poac,start_DOY,Cardiff,Leicester,pearson,0.8,strong correlation,positive,0.03,True,0.21206510955229244,False
+Poac,start_DOY,Dublin,Invergowrie,pearson,0.26,weak correlation,positive,0.57,False,0.8702290076335877,False
+Poac,start_DOY,Dublin,Leicester,pearson,0.72,strong correlation,positive,0.07,False,0.2853742458701504,False
+Poac,start_DOY,Invergowrie,Leicester,pearson,0.68,moderate correlation,positive,0.09,False,0.3214285714285714,False
+Poac,start_DOY,Belfast,Cardiff,spearman,0.79,strong correlation,positive,0.0362384626798271,True,0.22649039174891938,False
+Poac,start_DOY,Belfast,Dublin,spearman,0.57,moderate correlation,positive,0.1802019889115275,False,0.48703240246358787,False
+Poac,start_DOY,Belfast,Invergowrie,spearman,0.85,strong correlation,positive,0.0161971274678716,True,0.17049607860917476,False
+Poac,start_DOY,Belfast,Leicester,spearman,0.85,strong correlation,positive,0.0161971274678716,True,0.17049607860917476,False
+Poac,start_DOY,Cardiff,Dublin,spearman,0.39,weak correlation,positive,0.3833168704269725,False,0.7033337072054541,False
+Poac,start_DOY,Cardiff,Invergowrie,spearman,0.9,very strong correlation,positive,0.005620586715345,True,0.11241173430689999,False
+Poac,start_DOY,Cardiff,Leicester,spearman,0.76,strong correlation,positive,0.0489050991347263,True,0.2272727272727273,False
+Poac,start_DOY,Dublin,Invergowrie,spearman,0.29,weak correlation,positive,0.5306506599466652,False,0.8417468166945524,False
+Poac,start_DOY,Dublin,Leicester,spearman,0.67,moderate correlation,positive,0.1019204602461822,False,0.35144986291786967,False
+Poac,start_DOY,Invergowrie,Leicester,spearman,0.8,strong correlation,positive,0.0307494408850824,True,0.21206510955229244,False
